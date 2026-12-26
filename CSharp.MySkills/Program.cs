@@ -147,89 +147,112 @@ class MyClass
            // }
            
            //1
-           // int[] numbers = { 4, 9, 2, 9, 7 };
-           // for (int i = 0; i < numbers.Length; i++)
-           // {
-           //     int MaxIndex(int[] arr)
-           //     {
-           //         int result = numbers[0];
-           //         if (i == result)
-           //         {
-           //             return i + 1;
-           //         }
+           int[] numbers = { 4, 9, 2, 9, 7 };
+           
+           
+               int MaxIndex(int[] arr, int number)
+               {
+                   for (int i = 0; i < numbers.Length; i++)
+                   {
+                       if (number == numbers[i])
+                       {
+                           return i;
+                       }
+                       
+                   }
+                  
+           
+           
+                   return 0;
+               }
+               Console.WriteLine(MaxIndex(numbers,9));
+           
+           //2
+           // int[] test1 = { 5, 3, 8, 3 };
            //
-           // 
+           // int FindIndex(int[] arr, int value)
+           // {
+           //     for (int i = 0; i < test1.Length; i++)
+           //     {
+           //         if (value == arr[i])
+           //         {
+           //             return i;
+           //         } 
+           //     }
+           //
+           //     return -1;
+           // }
+           // Console.WriteLine(FindIndex(test1, 11));
+
+
+
+
+
+           //3
+
+           // int[] test1 = { 1, 2, 2, 5, 9 }; //true
+           // int[] test2 = { 1, 4, 3 }; //false
+           //
+           // bool IsSorted(int[] arr)
+           // {
+           //     for (int i = 0; i < test1.Length; i++)
+           //     {
+           //         int a = test1[0];
+           //         if ( i > a )
+           //         {
+           //             return true;
+           //         }   
+           //         // if ( i < test2[0] )
+           //         // {
+           //         //     return false;
+           //         // }
+           //     }
+           //
+           //     return false;
+           // }
+
+           //6
+           // int[] test1 = { 4, 1, 4, 2, 7, 1, 4 };
+           // int[] test2 = { 1, 2, 3 };
+           //
+           // void PrintDuplicates(int[] arr)
+           // {
+           //     foreach (int a in test1)
+           //     {
+           //         if (a == test1[0])
+           //         {
+           //             Console.WriteLine(test1[0]);
+           //             
+           //         }
+           //         else if (a == test1[1])
+           //         {
+           //             Console.WriteLine(test1[1]);
+           //         }
            //         
            //     }
-           //     
-           //     
            // }
-           //
-             //3
+           // PrintDuplicates(test1);
 
-             // int[] test1 = { 1, 2, 2, 5, 9 }; //true
-             // int[] test2 = { 1, 4, 3 }; //false
-             //
-             // bool IsSorted(int[] arr)
-             // {
-             //     for (int i = 0; i < test1.Length; i++)
-             //     {
-             //         int a = test1[0];
-             //         if ( i > a )
-             //         {
-             //             return true;
-             //         }   
-             //         // if ( i < test2[0] )
-             //         // {
-             //         //     return false;
-             //         // }
-             //     }
-             //
-             //     return false;
-             // }
-             
-             //6
-             // int[] test1 = { 4, 1, 4, 2, 7, 1, 4 };
-             // int[] test2 = { 1, 2, 3 };
-             //
-             // void PrintDuplicates(int[] arr)
-             // {
-             //     foreach (int a in test1)
-             //     {
-             //         if (a == test1[0])
-             //         {
-             //             Console.WriteLine(test1[0]);
-             //             
-             //         }
-             //         else if (a == test1[1])
-             //         {
-             //             Console.WriteLine(test1[1]);
-             //         }
-             //         
-             //     }
-             // }
-             // PrintDuplicates(test1);
-
-             //Homework 1.
-             // for (int i = 10; i <= 20; i += 3)
-             // {
-             //     Console.WriteLine(i);
-             // }
-             //Homework 2.
-             // for (int i = 10; i <= 20; i += 1)
-             // {
-             //     Console.WriteLine(i);
-             // }
-             //Homework 3.
-             // for (int i = 10; i >= 5; i--)
-             // {
-             //     Console.WriteLine(i);
-             // }
-             //Homework 4.
-             for (int i = 0; i <= 100; i += 10)
-             {
-                 Console.WriteLine(i);
-             }
+           //Homework 1.
+           // for (int i = 10; i <= 20; i += 3)
+           // {
+           //     Console.WriteLine(i);
+           // }
+           //Homework 2.
+           // for (int i = 10; i <= 20; i += 1)
+           // {
+           //     Console.WriteLine(i);
+           // }
+           //Homework 3.
+           // for (int i = 10; i >= 5; i--)
+           // {
+           //     Console.WriteLine(i);
+           // }
+           //Homework 4.
+           // for (int i = 0; i <= 100; i += 10)
+           // {
+           //     Console.WriteLine(i);
+           // }
 
 
 
